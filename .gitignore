@@ -1,0 +1,10 @@
+*init.sh
+.venv/
+venv/
+.env
+__pycache__/
+*.py[cod]
+*.sqlite3
+.vscode/
+*.code-workspace
+
